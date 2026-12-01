@@ -1,105 +1,105 @@
 <!--
-  SAMUEL SANTOS — GITHUB PROFILE
-  Visual direction: cinematic editorial / obsidian / warm ivory / muted gold
-  Keep project statuses honest and update the project links as repositories become public.
+  SAMUEL SANTOS — PERFIL NO GITHUB
+  Direção visual: editorial cinematográfico / obsidiana / branco quente / dourado fosco
+  Mantenha os status dos projetos honestos e atualize os links conforme os repositórios se tornarem públicos.
 -->
 
 <div align="center">
-  <img src="assets/profile-header.svg" alt="Samuel Santos | Creative Technologist — Ideas into experiences" width="100%" />
+  <img src="assets/profile-header.svg" alt="Samuel Santos | Tecnólogo Criativo — Ideias transformadas em experiências" width="100%" />
 </div>
 
 <p align="center">
-  <a href="#about">ABOUT</a>&nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="#selected-work">SELECTED WORK</a>&nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="#toolkit">TOOLKIT</a>&nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="#github-activity">ACTIVITY</a>
+  <a href="#sobre">SOBRE</a>&nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="#trabalhos-selecionados">TRABALHOS SELECIONADOS</a>&nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="#ferramentas">FERRAMENTAS</a>&nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="#atividade-no-github">ATIVIDADE</a>
 </p>
 
 ---
 
-## About
+## Sobre
 
-I'm **Samuel Santos**, a creative professional exploring the intersection of **creative direction, AI-assisted production, motion design and technology**.
+Sou **Samuel Santos**, um profissional criativo que explora a interseção entre **direção criativa, produção assistida por IA, motion design e tecnologia**.
 
-I enjoy turning early ideas into visual systems, stories and digital experiences. My process moves between concept development, visual research, experimentation and implementation, bringing creative thinking and technical curiosity into the same workflow.
+Gosto de transformar ideias iniciais em sistemas visuais, narrativas e experiências digitais. Meu processo percorre o desenvolvimento de conceitos, a pesquisa visual, a experimentação e a implementação, reunindo pensamento criativo e curiosidade técnica em um único fluxo de trabalho.
 
-**Current direction**  
-Creative Technology · Visual Storytelling · AI-Assisted Workflows · Interactive Experiences
+**Direção atual**  
+Tecnologia Criativa · Narrativa Visual · Fluxos de Trabalho Assistidos por IA · Experiências Interativas
 
-## Selected work
+## Trabalhos selecionados
 
-A selection of ongoing projects and experiments. Their status is intentionally explicit: concepts and prototypes are not presented as finished products.
+Uma seleção de projetos e experimentos em andamento. O status é indicado de forma explícita: conceitos e protótipos não são apresentados como produtos finalizados.
 
 <table>
   <tr>
     <td width="50%" valign="top">
       <strong>01 / EDEN</strong><br />
-      <sub>Digital platform · IN DEVELOPMENT</sub>
-      <p>A digital environment exploring community, real-time communication and AI-assisted experiences. The project includes frontend, backend and communication experiments.</p>
+      <sub>Plataforma digital · EM DESENVOLVIMENTO</sub>
+      <p>Um ambiente digital que explora comunidade, comunicação em tempo real e experiências assistidas por IA. O projeto inclui experimentos de frontend, backend e comunicação.</p>
       <sub>React · TypeScript · Vite · Node.js · WebSocket · LiveKit · OpenAI</sub>
     </td>
     <td width="50%" valign="top">
       <strong>02 / AURA</strong><br />
-      <sub>Creative intelligence system · IN DEVELOPMENT</sub>
-      <p>A structured creative workflow for developing audiovisual concepts, story worlds, storyboards, shotlists and continuity checks.</p>
-      <sub>Creative systems · AI workflows · Storyboarding · Production design</sub>
+      <sub>Sistema de inteligência criativa · EM DESENVOLVIMENTO</sub>
+      <p>Um fluxo de trabalho criativo estruturado para desenvolver conceitos audiovisuais, universos narrativos, storyboards, listas de planos e verificações de continuidade.</p>
+      <sub>Sistemas criativos · Fluxos de IA · Storyboarding · Direção de arte</sub>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <strong>03 / HERDEIROS DO VÉU</strong><br />
-      <sub>Original narrative universe · IN DEVELOPMENT</sub>
-      <p>An original worldbuilding project built around lore, characters, supernatural entities, artifacts and cinematic storytelling.</p>
-      <sub>Worldbuilding · Narrative design · Visual development</sub>
+      <sub>Universo narrativo original · EM DESENVOLVIMENTO</sub>
+      <p>Um projeto original de construção de mundo baseado em lore, personagens, entidades sobrenaturais, artefatos e narrativa cinematográfica.</p>
+      <sub>Construção de mundos · Design narrativo · Desenvolvimento visual</sub>
     </td>
     <td width="50%" valign="top">
       <strong>04 / SAMUEL'S PIXEL WORLD</strong><br />
-      <sub>Interactive pixel-art experiment · PROTOTYPE</sub>
-      <p>A personal interactive space with an avatar, clickable objects and dialogue. The existing prototype is a foundation for a future expanded version.</p>
-      <sub>HTML · CSS · JavaScript · Pixel art · Interaction</sub>
+      <sub>Experimento interativo de pixel art · PROTÓTIPO</sub>
+      <p>Um espaço interativo pessoal com avatar, objetos clicáveis e diálogos. O protótipo atual é a base para uma versão futura ampliada.</p>
+      <sub>HTML · CSS · JavaScript · Pixel art · Interação</sub>
     </td>
   </tr>
 </table>
 
-### Learning lab
+### Laboratório de aprendizagem
 
-A practical JavaScript exercise: **[Numero-Secreto](https://github.com/Samuel-Lysglu-Santos/Numero-Secreto)** — a number-guessing game using DOM interaction, randomized rounds and browser speech synthesis.
+Um exercício prático de JavaScript: **[Numero-Secreto](https://github.com/Samuel-Lysglu-Santos/Numero-Secreto)** — um jogo de adivinhação de números que usa interação com o DOM, rodadas aleatórias e síntese de voz do navegador.
 
-## Toolkit
+## Ferramentas
 
-Tools and technologies used or explored across my projects. This is a snapshot of my current practice, not a claim of expert-level proficiency in every item.
+Ferramentas e tecnologias utilizadas ou exploradas nos meus projetos. Este é um panorama da minha prática atual, não uma afirmação de domínio avançado em todos os itens.
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,vite,nodejs,git,github,vscode&theme=dark" alt="HTML, CSS, JavaScript, TypeScript, React, Vite, Node.js, Git, GitHub and VS Code" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,vite,nodejs,git,github,vscode&theme=dark" alt="HTML, CSS, JavaScript, TypeScript, React, Vite, Node.js, Git, GitHub e VS Code" />
 </p>
 
-**Creative practice**  
-Creative Direction · Visual Identity · Motion Design · AI-Assisted Production · Visual Storytelling · Worldbuilding · UX/UI Exploration
+**Prática criativa**  
+Direção Criativa · Identidade Visual · Motion Design · Produção Assistida por IA · Narrativa Visual · Construção de Mundos · Exploração de UX/UI
 
-## GitHub activity
+## Atividade no GitHub
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Samuel-Lysglu-Santos&show_icons=true&hide_border=true&include_all_commits=true&bg_color=0B0D0F&title_color=C7A66B&text_color=F2EEE6&icon_color=C7A66B&rank_icon=github" alt="GitHub profile statistics" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Samuel-Lysglu-Santos&layout=compact&hide_border=true&bg_color=0B0D0F&title_color=C7A66B&text_color=F2EEE6" alt="Most used languages" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Samuel-Lysglu-Santos&show_icons=true&hide_border=true&include_all_commits=true&bg_color=0B0D0F&title_color=C7A66B&text_color=F2EEE6&icon_color=C7A66B&rank_icon=github" alt="Estatísticas do perfil no GitHub" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Samuel-Lysglu-Santos&layout=compact&hide_border=true&bg_color=0B0D0F&title_color=C7A66B&text_color=F2EEE6" alt="Linguagens mais utilizadas" />
 </div>
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=Samuel-Lysglu-Santos&hide_border=true&background=0B0D0F&ring=C7A66B&fire=C7A66B&currStreakLabel=F2EEE6&sideLabels=A9A59D&dates=77736C&currStreakNum=F2EEE6&sideNums=F2EEE6" alt="GitHub contribution streak" />
+  <img src="https://streak-stats.demolab.com?user=Samuel-Lysglu-Santos&hide_border=true&background=0B0D0F&ring=C7A66B&fire=C7A66B&currStreakLabel=F2EEE6&sideLabels=A9A59D&dates=77736C&currStreakNum=F2EEE6&sideNums=F2EEE6" alt="Sequência de contribuições no GitHub" />
 </div>
 
-## Contribution trail
+## Histórico de contribuições
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/Samuel-Lysglu-Santos/Samuel-Lysglu-Santos/output/github-contribution-grid-snake.svg" alt="Animated contribution graph" width="100%" />
+  <img src="https://raw.githubusercontent.com/Samuel-Lysglu-Santos/Samuel-Lysglu-Santos/output/github-contribution-grid-snake.svg" alt="Gráfico animado de contribuições" width="100%" />
 </div>
 
 ---
 
 <div align="center">
-  <img src="assets/profile-signature.svg" alt="Samuel Santos signature mark" width="100%" />
-  <sub>IDEAS INTO EXPERIENCES · BUILT WITH CURIOSITY AND INTENTION</sub>
+  <img src="assets/profile-signature.svg" alt="Marca de assinatura de Samuel Santos" width="100%" />
+  <sub>IDEIAS TRANSFORMADAS EM EXPERIÊNCIAS · CRIADO COM CURIOSIDADE E INTENÇÃO</sub>
 </div>
 
 <p align="center">
-  <a href="https://github.com/Samuel-Lysglu-Santos">Explore my repositories</a>
+  <a href="https://github.com/Samuel-Lysglu-Santos">Explore meus repositórios</a>
 </p>
