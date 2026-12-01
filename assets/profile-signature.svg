@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="90" viewBox="0 0 1200 90" role="img" aria-label="Samuel Santos signature divider">
+  <rect width="1200" height="90" fill="#0B0D0F" rx="12"/><path d="M32 45H510M690 45H1168" stroke="#C7A66B" stroke-opacity=".35"/>
+  <circle cx="600" cy="45" r="19" fill="none" stroke="#C7A66B" stroke-opacity=".7"/><path d="M590 32C600 23 613 34 607 43L594 57C588 63 593 70 602 65" fill="none" stroke="#D6B779" stroke-width="2.4" stroke-linecap="round"/>
+  <circle cx="600" cy="45" r="3" fill="#D6B779"/>
+</svg>

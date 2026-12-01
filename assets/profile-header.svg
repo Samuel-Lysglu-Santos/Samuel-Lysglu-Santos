@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+  <title id="title">Samuel Santos — Creative Technologist</title>
+  <desc id="desc">Editorial dark banner with a warm gold monogram and a creative technology positioning statement.</desc>
+  <defs>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F0D6A0"/><stop offset=".48" stop-color="#C7A66B"/><stop offset="1" stop-color="#80633D"/>
+    </linearGradient>
+    <radialGradient id="glow"><stop offset="0" stop-color="#C7A66B" stop-opacity=".17"/><stop offset="1" stop-color="#C7A66B" stop-opacity="0"/></radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#E8E1D3" stroke-opacity=".055" stroke-width="1"/></pattern>
+  </defs>
+  <rect width="1200" height="360" rx="22" fill="#0B0D0F"/><rect width="1200" height="360" rx="22" fill="url(#grid)"/>
+  <circle cx="1010" cy="174" r="270" fill="url(#glow)"/>
+  <path d="M72 54V306" stroke="url(#gold)" stroke-width="3"/><path d="M91 54H1128" stroke="#E8E1D3" stroke-opacity=".15"/>
+  <text x="100" y="82" fill="#C7A66B" font-family="Arial, Helvetica, sans-serif" font-size="13" letter-spacing="4">SAMUEL SANTOS  /  CREATIVE TECHNOLOGY</text>
+  <text x="96" y="184" fill="#F2EEE6" font-family="Arial, Helvetica, sans-serif" font-size="75" font-weight="700" letter-spacing="-3">Ideas into</text>
+  <text x="96" y="263" fill="#F2EEE6" font-family="Arial, Helvetica, sans-serif" font-size="75" font-weight="700" letter-spacing="-3">experiences<tspan fill="url(#gold)">.</tspan></text>
+  <text x="101" y="310" fill="#A9A59D" font-family="Arial, Helvetica, sans-serif" font-size="14" letter-spacing="2.8">DIRECTION  ·  AI  ·  MOTION  ·  INTERACTIVE SYSTEMS</text>
+  <g transform="translate(930 103)">
+    <circle cx="92" cy="76" r="94" fill="none" stroke="#C7A66B" stroke-opacity=".33"/><circle cx="92" cy="76" r="75" fill="none" stroke="#C7A66B" stroke-opacity=".18" stroke-dasharray="2 8"/>
+    <path d="M44 40C63 15 119 14 140 43C157 67 138 92 108 99L72 108C49 114 43 132 56 147C71 165 114 161 138 137" fill="none" stroke="url(#gold)" stroke-width="9" stroke-linecap="round"/>
+    <path d="M92 8V-8M177 76H193M92 160V176M7 76H-9" stroke="#C7A66B" stroke-opacity=".55" stroke-width="1.5"/><circle cx="92" cy="76" r="4" fill="#F0D6A0"/>
+    <text x="92" y="215" fill="#C7A66B" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" letter-spacing="4">SS / 001</text>
+  </g>
+  <text x="1100" y="330" fill="#77736C" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="10" letter-spacing="2">PORTFOLIO  ·  GITHUB</text>
+</svg>
